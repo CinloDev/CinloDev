@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="#sobre-mí"><img src="assets/nav/about.svg" height="36" alt="01: Sobre mí"/></a>&nbsp;
-  <a href="#proyectos-destacados"><img src="assets/nav/projects.svg" height="36" alt="02: Proyectos"/></a>&nbsp;
-  <a href="#stack-tecnológico"><img src="assets/nav/stack.svg" height="36" alt="03: Stack"/></a>&nbsp;
-  <a href="#github-en-números"><img src="assets/nav/stats.svg" height="36" alt="04: Stats"/></a>&nbsp;
-  <a href="#contacto"><img src="assets/nav/contact.svg" height="36" alt="05: Contacto"/></a>
+  <a href="#-sobre-mí"><img src="assets/nav/about.svg" height="36" alt="01: Sobre mí"/></a>&nbsp;
+  <a href="#-proyectos-destacados"><img src="assets/nav/projects.svg" height="36" alt="02: Proyectos"/></a>&nbsp;
+  <a href="#-stack-tecnológico"><img src="assets/nav/stack.svg" height="36" alt="03: Stack"/></a>&nbsp;
+  <a href="#-github-en-números"><img src="assets/nav/stats.svg" height="36" alt="04: Stats"/></a>&nbsp;
+  <a href="#-contacto"><img src="assets/nav/contact.svg" height="36" alt="05: Contacto"/></a>
 </p>
 
 ## <img src="assets/icons/neko-about.svg" width="26" height="26" align="absmiddle" /> Sobre mí
