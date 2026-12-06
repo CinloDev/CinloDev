@@ -25,12 +25,21 @@ Trabajo principalmente con React, Next.js y TypeScript, combinando arquitectura 
 ## <img src="assets/icons/neko-projects.svg" width="26" height="26" align="absmiddle" /> Proyectos destacados
 
 <p align="center">
-  <a href="https://labs.cinlodev.com/"><img src="assets/cards/cinlolabs.svg" width="49%" alt="CinloLabs — Gestión operativa para laboratorios dentales (Next.js, TypeScript, Supabase, RLS)"/></a>
-  <a href="https://aldia.cinlodev.com/"><img src="assets/cards/aldia.svg" width="49%" alt="AlDía — Finanzas personales y grupos compartidos (Next.js, React, Supabase, PostgreSQL)"/></a>
-  <a href="https://github.com/CinloDev/pi-cinlodev-cute"><img src="assets/cards/pi-cinlodev-cute.svg" width="49%" alt="pi-cinlodev-cute — Suite visual y telemetría para Pi Coding Agent (TypeScript, Pi SDK, TUI)"/></a>
-  <a href="https://github.com/CinloDev/pi-sdd-profiles"><img src="assets/cards/pi-sdd-profiles.svg" width="49%" alt="pi-sdd-profiles — Perfiles SDD y subagentes en caliente para Pi (TypeScript, Pi SDK, TUI)"/></a>
-  <a href="https://nekojobs.cinlodev.com/"><img src="assets/cards/nekojobs.svg" width="49%" alt="NekoJobs — Tracker local-first para búsqueda laboral (Next.js, TypeScript, Zustand, Tailwind)"/></a>
-  <a href="https://nekotools.cinlodev.com/"><img src="assets/cards/nekotools.svg" width="49%" alt="NekoTools — Utilidades web privacy-first en tu navegador (Vite, React 19, TypeScript, Web Workers)"/></a>
+  <a href="https://labs.cinlodev.com/"><img src="assets/cards/cinlolabs.svg" width="48%" alt="CinloLabs — Gestión operativa para laboratorios dentales (Next.js, TypeScript, Supabase, RLS)"/></a>
+  &nbsp;&nbsp;
+  <a href="https://aldia.cinlodev.com/"><img src="assets/cards/aldia.svg" width="48%" alt="AlDía — Finanzas personales y grupos compartidos (Next.js, React, Supabase, PostgreSQL)"/></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/CinloDev/pi-cinlodev-cute"><img src="assets/cards/pi-cinlodev-cute.svg" width="48%" alt="pi-cinlodev-cute — Suite visual y telemetría para Pi Coding Agent (TypeScript, Pi SDK, TUI)"/></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/CinloDev/pi-sdd-profiles"><img src="assets/cards/pi-sdd-profiles.svg" width="48%" alt="pi-sdd-profiles — Perfiles SDD y subagentes en caliente para Pi (TypeScript, Pi SDK, TUI)"/></a>
+</p>
+
+<p align="center">
+  <a href="https://nekojobs.cinlodev.com/"><img src="assets/cards/nekojobs.svg" width="48%" alt="NekoJobs — Tracker local-first para búsqueda laboral (Next.js, TypeScript, Zustand, Tailwind)"/></a>
+  &nbsp;&nbsp;
+  <a href="https://nekotools.cinlodev.com/"><img src="assets/cards/nekotools.svg" width="48%" alt="NekoTools — Utilidades web privacy-first en tu navegador (Vite, React 19, TypeScript, Web Workers)"/></a>
 </p>
 
 <p align="center">
@@ -54,8 +63,9 @@ Trabajo principalmente con React, Next.js y TypeScript, combinando arquitectura 
 ## <img src="assets/icons/neko-stats.svg" width="26" height="26" align="absmiddle" /> GitHub en números
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/CinloDev/CinloDev/output/stats.svg" width="49%" alt="Estadísticas de GitHub de CinloDev"/>
-  <img src="https://raw.githubusercontent.com/CinloDev/CinloDev/output/languages.svg" width="49%" alt="Lenguajes más usados en repositorios públicos de CinloDev"/>
+  <img src="https://raw.githubusercontent.com/CinloDev/CinloDev/output/stats.svg" width="48%" alt="Estadísticas de GitHub de CinloDev"/>
+  &nbsp;&nbsp;
+  <img src="https://raw.githubusercontent.com/CinloDev/CinloDev/output/languages.svg" width="48%" alt="Lenguajes más usados en repositorios públicos de CinloDev"/>
 </p>
 
 <picture>
@@ -73,7 +83,7 @@ Trabajo principalmente con React, Next.js y TypeScript, combinando arquitectura 
   &nbsp;
   <a href="mailto:hello@cinlodev.com"><img src="assets/contact-email.svg" height="58" alt="Email: hello@cinlodev.com"/></a>
   &nbsp;
-  <a href="https://github.com/CinloDev"><img src="assets/contact-github.svg" height="58" alt="GitHub: @CinloDev"/></a>
+  <a href="https://www.linkedin.com/in/cinlodev/"><img src="assets/contact-linkedin.svg" height="58" alt="LinkedIn: /in/cinlodev"/></a>
 </p>
 
 <br/>

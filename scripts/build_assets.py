@@ -167,7 +167,7 @@ SUBTITLE = "CinloDev · TypeScript, arquitectura limpia y estética dark termina
 CONTACT = [
     ("portfolio", "Portfolio", "portfolio.cinlodev.com", C["pink"]),
     ("email", "Email", "hello@cinlodev.com", C["lavender"]),
-    ("github", "GitHub", "@CinloDev", C["mint"]),
+    ("linkedin", "LinkedIn", "/in/cinlodev", C["cyan"]),
 ]
 
 
@@ -236,6 +236,15 @@ def custom_glyph(spec, x, y, size, color=None):
             f'<svg x="{x}" y="{y}" width="{size}" height="{size}" viewBox="0 0 24 24">'
             f'<rect x="2" y="4" width="20" height="16" rx="3" stroke="{col}" stroke-width="1.8" fill="{col}" fill-opacity=".12"/>'
             f'<path d="M7 9l3.5 3L7 15M12.5 15h4.5" stroke="{col}" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'
+        )
+    if spec == "!linkedin":
+        col = color or C["cyan"]
+        return (
+            f'<svg x="{x}" y="{y}" width="{size}" height="{size}" viewBox="0 0 24 24">'
+            f'<rect x="2.5" y="2.5" width="19" height="19" rx="4" stroke="{col}" stroke-width="1.8" fill="none"/>'
+            f'<circle cx="7.8" cy="8.2" r="1.35" fill="{col}"/>'
+            f'<path d="M7.8 11.2v6M11.6 17.2v-6M11.6 13.6a2.6 2.6 0 0 1 5 1v2.6" '
+            f'stroke="{col}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>'
         )
     if spec == "!portfolio":
         col = color or C["pink"]
@@ -386,7 +395,7 @@ def contact_button(slug, label, value, color):
         f'<linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1">'
         f'<stop offset="0" stop-color="{color}"/><stop offset="1" stop-color="{C["line"]}"/></linearGradient>'
     )
-    glyph = icon("github", 20, h / 2 - 11, 22, color) if slug == "github" else custom_glyph(f"!{slug}", 20, h / 2 - 11, 22, color)
+    glyph = custom_glyph(f"!{slug}", 20, h / 2 - 11, 22, color)
     body = (
         f'<rect x=".75" y=".75" width="{w - 1.5}" height="{h - 1.5}" rx="{(h - 1.5) / 2}" fill="{C["panel"]}" '
         f'stroke="url(#stroke)" stroke-width="1.5"/>'
