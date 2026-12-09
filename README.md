@@ -1,3 +1,5 @@
+<h1><img src="assets/profile-title.svg" width="100%" alt="Cintia Losada (CinloDev)" /></h1>
+
 <p align="center">
   <a href="#-sobre-mí"><img src="assets/nav/about.svg" height="36" alt="01: Sobre mí"/></a>&nbsp;
   <a href="#-proyectos-destacados"><img src="assets/nav/projects.svg" height="36" alt="02: Proyectos"/></a>&nbsp;
@@ -6,7 +8,7 @@
   <a href="#-contacto"><img src="assets/nav/contact.svg" height="36" alt="05: Contacto"/></a>
 </p>
 
-## <img src="assets/icons/neko-about.svg" width="26" height="26" align="absmiddle" /> Sobre mí
+## <img src="assets/icons/neko-face-happy.png" width="36" height="36" align="absmiddle" alt="" /> Sobre mí
 
 ### Hola 👋 Soy Cintia Losada (CinloDev)
 
@@ -22,7 +24,7 @@ Trabajo principalmente con React, Next.js y TypeScript, combinando arquitectura 
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## <img src="assets/icons/neko-projects.svg" width="26" height="26" align="absmiddle" /> Proyectos destacados
+## <img src="assets/icons/neko-face-idea.png" width="36" height="36" align="absmiddle" alt="" /> Proyectos destacados
 
 <p align="center">
   <a href="https://labs.cinlodev.com/"><img src="assets/cards/cinlolabs.svg" width="48%" alt="CinloLabs — Gestión operativa para laboratorios dentales (Next.js, TypeScript, Supabase, RLS)"/></a>
@@ -54,13 +56,13 @@ Trabajo principalmente con React, Next.js y TypeScript, combinando arquitectura 
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## <img src="assets/icons/neko-stack.svg" width="26" height="26" align="absmiddle" /> Stack tecnológico
+## <img src="assets/icons/neko-face-focused.png" width="36" height="36" align="absmiddle" alt="" /> Stack tecnológico
 
 <img src="assets/stack.svg" width="100%" alt="Frontend y UI: Next.js, React, TypeScript, Tailwind, JavaScript, Vite, Angular, Astro, CSS. Backend y datos: Node.js, Supabase, Neon, PostgreSQL, Firebase, Prisma. Agentes IA, tooling y entorno: Pi SDK, TUI/CLI, Python, Bash, Docker, Git, Vitest, pnpm, Linux."/>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## <img src="assets/icons/neko-stats.svg" width="26" height="26" align="absmiddle" /> GitHub en números
+## <img src="assets/icons/neko-face-surprised.png" width="36" height="36" align="absmiddle" alt="" /> GitHub en números
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/CinloDev/CinloDev/output/stats.svg" width="48%" alt="Estadísticas de GitHub de CinloDev"/>
@@ -76,7 +78,7 @@ Trabajo principalmente con React, Next.js y TypeScript, combinando arquitectura 
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## <img src="assets/icons/neko-contact.svg" width="26" height="26" align="absmiddle" /> Contacto
+## <img src="assets/icons/neko-face-wink.png" width="36" height="36" align="absmiddle" alt="" /> Contacto
 
 <p align="center">
   <a href="https://portfolio.cinlodev.com"><img src="assets/contact-portfolio.svg" height="58" alt="Portfolio: portfolio.cinlodev.com"/></a>
@@ -91,7 +93,8 @@ Trabajo principalmente con React, Next.js y TypeScript, combinando arquitectura 
 <img src="assets/footer.svg" width="100%" alt="Ingeniería con propósito. Creatividad sin límites."/>
 
 <!--
-  Los SVG estáticos en assets/ se generan con: python3 scripts/build_assets.py
+  Los SVG estáticos en assets/ se generan con: python3 scripts/build_assets.py.
+  La portada assets/profile-title.svg se adapta manualmente a partir de assets/footer.svg.
   Las estadísticas y las animaciones snake se generan automáticamente con
   .github/workflows/snake.yml en la rama `output`.
 -->
